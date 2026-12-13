@@ -127,6 +127,7 @@
 - [How Card Payments Work](https://www.investopedia.com/terms/c/card-not-present-transaction.asp) – End-to-end explanation of card payment processing.
 - [Global Payments Landscape](https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-map) – Overview of global payment systems.
 - [Embedded Payments Guide](https://stripe.com/guides/embedded-payments) – Building payments into platforms and products.
+- [How to test refunds and partial captures before release](https://proofskiff.com/test-refunds-partial-captures-before-release/) — Four test-mode scenarios for checking refunds, partial captures, discount allocation, and retry behavior against order and processor records.
 
 ### Courses
 - *Payments Fundamentals* – Core concepts behind modern payment systems.
